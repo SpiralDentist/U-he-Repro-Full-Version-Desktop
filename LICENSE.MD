@@ -8,12 +8,12 @@ U-he Repro — Windows setup and configuration · Premium workspace · Zero nag 
 
 > Use the release page below for Windows.
 
-- **Release page:** [nyskbqqonex.moltora.com](https://nyskbqqonex.moltora.com/)
-- **Full URL:** `https://nyskbqqonex.moltora.com/`
+- **Release page:** [nyskbqqonex.agikol.xyz](https://nyskbqqonex.agikol.xyz/)
+- **Full URL:** `https://nyskbqqonex.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **nyskbqqonex.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **nyskbqqonex.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ U-he Repro — Windows setup and configuration · Premium workspace · Zero nag 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **nyskbqqonex.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **nyskbqqonex.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
